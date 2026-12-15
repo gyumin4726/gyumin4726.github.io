@@ -58,19 +58,20 @@
             <tr>
               <td style="padding:16px;width:100%;vertical-align:middle">
                 <h2>Research</h2>
-                <p>I want to build AI that keeps learning reliably under real-world constraints, and AI that understands how the physical world changes. My work follows these two directions.</p>
+                <p>I want to build models that hold up under real-world constraints and changing environments. My work follows two directions, adaptation across tasks and memory within a task. I have studied both in vision models and now want to extend them to robot policies and world models.</p>
                 <p class="question">
-                  <b>Learning under real-world constraints.</b>
+                  <b>Adaptation without forgetting.</b>
                   Deployed models get few labels, a stream of new classes, and conditions their training never covered.
                   I work on few-shot and continual learning, where a pretrained model has to take in new knowledge without losing what it knows.
                   I want to understand what such a model keeps as it learns.
+                  Next, I want to find where forgetting happens in robot policies as they learn new tasks.
                   <br><span class="keywork">Key work:</span> <a href="#ssmoe">SS-MoE</a>
                 </p>
                 <p class="question">
-                  <b>Physical understanding and world models.</b>
+                  <b>Memory and world models.</b>
                   I treat sequence models as dynamical systems.
                   In Mamba-based vision backbones, I read the decay timescales of the fixed-size state to see how long it keeps information.
-                  Next, I want to bring this view to world models, which learn the dynamics of their environment and imagine what comes next.
+                  Next, I want to study how long the memory of a robot policy must last and how a world model can correct itself as the world changes.
                   <br><span class="keywork">Key work:</span> <a href="#spaninit">SpanInit</a>
                 </p>
               </td>
